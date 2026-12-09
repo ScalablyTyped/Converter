@@ -40,25 +40,25 @@ object typesVueMod {
   trait Vue extends StObject {
     
     @JSName("$attrs")
-    val $attrs: Record[String, String] = js.native
+    val `$attrs`: Record[String, String] = js.native
     
     @JSName("$children")
-    val $children: js.Array[typings.vue.typesVueMod.Vue] = js.native
+    val `$children`: js.Array[typings.vue.typesVueMod.Vue] = js.native
     
     @JSName("$createElement")
-    def $createElement(): VNode = js.native
+    def `$createElement`(): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: String): VNode = js.native
+    def `$createElement`(tag: String): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: String, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: String, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: String, data: Unit, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: String, data: Unit, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: String, data: VNodeData): VNode = js.native
+    def `$createElement`(tag: String, data: VNodeData): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: String, data: VNodeData, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: String, data: VNodeData, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(
+    def `$createElement`(
       tag: js.Function0[
           Component[
             DefaultData[typings.vue.typesVueMod.Vue], 
@@ -69,7 +69,7 @@ object typesVueMod {
         ]
     ): VNode = js.native
     @JSName("$createElement")
-    def $createElement(
+    def `$createElement`(
       tag: js.Function0[
           Component[
             DefaultData[typings.vue.typesVueMod.Vue], 
@@ -81,7 +81,7 @@ object typesVueMod {
       children: VNodeChildren
     ): VNode = js.native
     @JSName("$createElement")
-    def $createElement(
+    def `$createElement`(
       tag: js.Function0[
           Component[
             DefaultData[typings.vue.typesVueMod.Vue], 
@@ -94,7 +94,7 @@ object typesVueMod {
       children: VNodeChildren
     ): VNode = js.native
     @JSName("$createElement")
-    def $createElement(
+    def `$createElement`(
       tag: js.Function0[
           Component[
             DefaultData[typings.vue.typesVueMod.Vue], 
@@ -106,7 +106,7 @@ object typesVueMod {
       data: VNodeData
     ): VNode = js.native
     @JSName("$createElement")
-    def $createElement(
+    def `$createElement`(
       tag: js.Function0[
           Component[
             DefaultData[typings.vue.typesVueMod.Vue], 
@@ -119,105 +119,105 @@ object typesVueMod {
       children: VNodeChildren
     ): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Unit, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: Unit, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Unit, data: Unit, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: Unit, data: Unit, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Unit, data: VNodeData): VNode = js.native
+    def `$createElement`(tag: Unit, data: VNodeData): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Unit, data: VNodeData, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: Unit, data: VNodeData, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: AsyncComponent[Any, Any, Any, Any]): VNode = js.native
+    def `$createElement`(tag: AsyncComponent[Any, Any, Any, Any]): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: AsyncComponent[Any, Any, Any, Any], children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: AsyncComponent[Any, Any, Any, Any], children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: AsyncComponent[Any, Any, Any, Any], data: Unit, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: AsyncComponent[Any, Any, Any, Any], data: Unit, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: AsyncComponent[Any, Any, Any, Any], data: VNodeData): VNode = js.native
+    def `$createElement`(tag: AsyncComponent[Any, Any, Any, Any], data: VNodeData): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: AsyncComponent[Any, Any, Any, Any], data: VNodeData, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: AsyncComponent[Any, Any, Any, Any], data: VNodeData, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Component[Any, Any, Any, Any]): VNode = js.native
+    def `$createElement`(tag: Component[Any, Any, Any, Any]): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Component[Any, Any, Any, Any], children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: Component[Any, Any, Any, Any], children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Component[Any, Any, Any, Any], data: Unit, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: Component[Any, Any, Any, Any], data: Unit, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Component[Any, Any, Any, Any], data: VNodeData): VNode = js.native
+    def `$createElement`(tag: Component[Any, Any, Any, Any], data: VNodeData): VNode = js.native
     @JSName("$createElement")
-    def $createElement(tag: Component[Any, Any, Any, Any], data: VNodeData, children: VNodeChildren): VNode = js.native
+    def `$createElement`(tag: Component[Any, Any, Any, Any], data: VNodeData, children: VNodeChildren): VNode = js.native
     @JSName("$createElement")
-    var $createElement_Original: CreateElement = js.native
+    var `$createElement_Original`: CreateElement = js.native
     
     @JSName("$data")
-    val $data: Record[String, Any] = js.native
+    val `$data`: Record[String, Any] = js.native
     
     @JSName("$delete")
-    def $delete(`object`: js.Object, key: String): Unit = js.native
+    def `$delete`(`object`: js.Object, key: String): Unit = js.native
     @JSName("$delete")
-    def $delete[T](array: js.Array[T], key: Double): Unit = js.native
+    def `$delete`[T](array: js.Array[T], key: Double): Unit = js.native
     @JSName("$delete")
-    var $delete_Original: FnCallObjectKey = js.native
+    var `$delete_Original`: FnCallObjectKey = js.native
     
     @JSName("$destroy")
-    def $destroy(): Unit = js.native
+    def `$destroy`(): Unit = js.native
     
     @JSName("$el")
-    val $el: HTMLElement = js.native
+    val `$el`: HTMLElement = js.native
     
     @JSName("$emit")
-    def $emit(event: String, args: Any*): this.type = js.native
+    def `$emit`(event: String, args: Any*): this.type = js.native
     
     @JSName("$forceUpdate")
-    def $forceUpdate(): Unit = js.native
+    def `$forceUpdate`(): Unit = js.native
     
     @JSName("$isServer")
-    val $isServer: Boolean = js.native
+    val `$isServer`: Boolean = js.native
     
     @JSName("$listeners")
-    val $listeners: Record[String, js.Function | js.Array[js.Function]] = js.native
+    val `$listeners`: Record[String, js.Function | js.Array[js.Function]] = js.native
     
     @JSName("$mount")
-    def $mount(): this.type = js.native
+    def `$mount`(): this.type = js.native
     @JSName("$mount")
-    def $mount(elementOrSelector: String): this.type = js.native
+    def `$mount`(elementOrSelector: String): this.type = js.native
     @JSName("$mount")
-    def $mount(elementOrSelector: String, hydrating: Boolean): this.type = js.native
+    def `$mount`(elementOrSelector: String, hydrating: Boolean): this.type = js.native
     @JSName("$mount")
-    def $mount(elementOrSelector: Unit, hydrating: Boolean): this.type = js.native
+    def `$mount`(elementOrSelector: Unit, hydrating: Boolean): this.type = js.native
     @JSName("$mount")
-    def $mount(elementOrSelector: Element): this.type = js.native
+    def `$mount`(elementOrSelector: Element): this.type = js.native
     @JSName("$mount")
-    def $mount(elementOrSelector: Element, hydrating: Boolean): this.type = js.native
+    def `$mount`(elementOrSelector: Element, hydrating: Boolean): this.type = js.native
     
     @JSName("$nextTick")
-    def $nextTick(): js.Promise[Unit] = js.native
+    def `$nextTick`(): js.Promise[Unit] = js.native
     @JSName("$nextTick")
-    def $nextTick(callback: js.ThisFunction0[/* this */ this.type, Unit]): Unit = js.native
+    def `$nextTick`(callback: js.ThisFunction0[/* this */ this.type, Unit]): Unit = js.native
     
     @JSName("$off")
-    def $off(): this.type = js.native
+    def `$off`(): this.type = js.native
     @JSName("$off")
-    def $off(event: String): this.type = js.native
+    def `$off`(event: String): this.type = js.native
     @JSName("$off")
-    def $off(event: String, callback: js.Function): this.type = js.native
+    def `$off`(event: String, callback: js.Function): this.type = js.native
     @JSName("$off")
-    def $off(event: js.Array[String]): this.type = js.native
+    def `$off`(event: js.Array[String]): this.type = js.native
     @JSName("$off")
-    def $off(event: js.Array[String], callback: js.Function): this.type = js.native
+    def `$off`(event: js.Array[String], callback: js.Function): this.type = js.native
     @JSName("$off")
-    def $off(event: Unit, callback: js.Function): this.type = js.native
+    def `$off`(event: Unit, callback: js.Function): this.type = js.native
     
     @JSName("$on")
-    def $on(event: String, callback: js.Function): this.type = js.native
+    def `$on`(event: String, callback: js.Function): this.type = js.native
     @JSName("$on")
-    def $on(event: js.Array[String], callback: js.Function): this.type = js.native
+    def `$on`(event: js.Array[String], callback: js.Function): this.type = js.native
     
     @JSName("$once")
-    def $once(event: String, callback: js.Function): this.type = js.native
+    def `$once`(event: String, callback: js.Function): this.type = js.native
     
     @JSName("$options")
-    val $options: ComponentOptions[
+    val `$options`: ComponentOptions[
         typings.vue.typesVueMod.Vue, 
         DefaultData[typings.vue.typesVueMod.Vue], 
         DefaultMethods[typings.vue.typesVueMod.Vue], 
@@ -226,53 +226,53 @@ object typesVueMod {
       ] = js.native
     
     @JSName("$parent")
-    val $parent: typings.vue.typesVueMod.Vue = js.native
+    val `$parent`: typings.vue.typesVueMod.Vue = js.native
     
     @JSName("$props")
-    val $props: Record[String, Any] = js.native
+    val `$props`: Record[String, Any] = js.native
     
     @JSName("$refs")
-    val $refs: StringDictionary[
+    val `$refs`: StringDictionary[
         typings.vue.typesVueMod.Vue | Element | (js.Array[Element | typings.vue.typesVueMod.Vue])
       ] = js.native
     
     @JSName("$root")
-    val $root: typings.vue.typesVueMod.Vue = js.native
+    val `$root`: typings.vue.typesVueMod.Vue = js.native
     
     @JSName("$scopedSlots")
-    val $scopedSlots: StringDictionary[ScopedSlot] = js.native
+    val `$scopedSlots`: StringDictionary[ScopedSlot] = js.native
     
     @JSName("$set")
-    def $set[T](array: js.Array[T], key: Double, value: T): T = js.native
+    def `$set`[T](array: js.Array[T], key: Double, value: T): T = js.native
     @JSName("$set")
-    def $set[T](`object`: js.Object, key: String, value: T): T = js.native
+    def `$set`[T](`object`: js.Object, key: String, value: T): T = js.native
     @JSName("$set")
-    var $set_Original: FnCall = js.native
+    var `$set_Original`: FnCall = js.native
     
     @JSName("$slots")
-    val $slots: StringDictionary[js.Array[VNode]] = js.native
+    val `$slots`: StringDictionary[js.Array[VNode]] = js.native
     
     @JSName("$ssrContext")
-    val $ssrContext: Any = js.native
+    val `$ssrContext`: Any = js.native
     
     @JSName("$vnode")
-    val $vnode: VNode = js.native
+    val `$vnode`: VNode = js.native
     
     @JSName("$watch")
-    def $watch(expOrFn: String, callback: js.ThisFunction2[/* this */ this.type, /* n */ Any, /* o */ Any, Unit]): js.Function0[Unit] = js.native
+    def `$watch`(expOrFn: String, callback: js.ThisFunction2[/* this */ this.type, /* n */ Any, /* o */ Any, Unit]): js.Function0[Unit] = js.native
     @JSName("$watch")
-    def $watch(
+    def `$watch`(
       expOrFn: String,
       callback: js.ThisFunction2[/* this */ this.type, /* n */ Any, /* o */ Any, Unit],
       options: WatchOptions
     ): js.Function0[Unit] = js.native
     @JSName("$watch")
-    def $watch[T](
+    def `$watch`[T](
       expOrFn: js.ThisFunction0[/* this */ this.type, T],
       callback: js.ThisFunction2[/* this */ this.type, /* n */ T, /* o */ T, Unit]
     ): js.Function0[Unit] = js.native
     @JSName("$watch")
-    def $watch[T](
+    def `$watch`[T](
       expOrFn: js.ThisFunction0[/* this */ this.type, T],
       callback: js.ThisFunction2[/* this */ this.type, /* n */ T, /* o */ T, Unit],
       options: WatchOptions
