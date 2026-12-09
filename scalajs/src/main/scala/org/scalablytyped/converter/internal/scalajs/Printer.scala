@@ -494,7 +494,9 @@ object Printer {
       case Name.APPLY      => "apply"
       case Name.THIS       => "this"
       case Name.SUPER      => "super"
-      case other           => other.value
+      case other =>
+        if (scalaVersion.is3 && other.unescaped.contains('$')) s"`${other.unescaped}`"
+        else other.value
     }
 
     val StringOrdering: Ordering[String] = Ordering[String]
@@ -612,7 +614,7 @@ object Printer {
     def formatExpr(indent: Int)(e: ExprTree): String =
       e match {
         case ExprTree.Val(name, value) =>
-          s"val ${name.value} = ${formatExpr(indent)(value)}"
+          s"val ${formatName(name)} = ${formatExpr(indent)(value)}"
         case ExprTree.TApply(ref, targs) =>
           s"${formatExpr(0)(ref)}[${targs.map(formatTypeRef(indent)).mkString(", ")}]"
         case ExprTree.If(pred, ifTrue, Some(ifFalse)) =>

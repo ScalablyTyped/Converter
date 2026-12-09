@@ -19,8 +19,8 @@ object aa {
   }
   object INotifyConfigProvider {
     
-    inline def apply($get: Any, defaultNotifyConfig: String, defaultTargetContainerName: String, notifyConfigs: Any): INotifyConfigProvider = {
-      val __obj = js.Dynamic.literal($get = $get.asInstanceOf[js.Any], defaultNotifyConfig = defaultNotifyConfig.asInstanceOf[js.Any], defaultTargetContainerName = defaultTargetContainerName.asInstanceOf[js.Any], notifyConfigs = notifyConfigs.asInstanceOf[js.Any])
+    inline def apply(`$get`: Any, defaultNotifyConfig: String, defaultTargetContainerName: String, notifyConfigs: Any): INotifyConfigProvider = {
+      val __obj = js.Dynamic.literal(`$get` = `$get`.asInstanceOf[js.Any], defaultNotifyConfig = defaultNotifyConfig.asInstanceOf[js.Any], defaultTargetContainerName = defaultTargetContainerName.asInstanceOf[js.Any], notifyConfigs = notifyConfigs.asInstanceOf[js.Any])
       __obj.asInstanceOf[INotifyConfigProvider]
     }
     

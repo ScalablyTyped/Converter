@@ -3,3 +3,8 @@ export declare class Test {
     get prop(): number;
     set prop(v: number);
 }
+
+export interface Meta {
+    $filler?: string;
+    $1: string;
+}

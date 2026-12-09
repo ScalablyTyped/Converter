@@ -85,19 +85,19 @@ object mod extends Shortcut {
   trait IServiceProvider extends StObject {
     
     @JSName("$get")
-    var $get: Any
+    var `$get`: Any
   }
   object IServiceProvider {
     
-    inline def apply($get: Any): IServiceProvider = {
-      val __obj = js.Dynamic.literal($get = $get.asInstanceOf[js.Any])
+    inline def apply(`$get`: Any): IServiceProvider = {
+      val __obj = js.Dynamic.literal(`$get` = `$get`.asInstanceOf[js.Any])
       __obj.asInstanceOf[IServiceProvider]
     }
     
     @scala.inline
     implicit open class MutableBuilder[Self <: IServiceProvider] (val x: Self) extends AnyVal {
       
-      inline def set$get(value: Any): Self = StObject.set(x, "$get", value.asInstanceOf[js.Any])
+      inline def `set$get`(value: Any): Self = StObject.set(x, "$get", value.asInstanceOf[js.Any])
     }
   }
   
@@ -145,7 +145,7 @@ object mod extends Shortcut {
     trait Function extends StObject {
       
       @JSName("$inject")
-      var $inject: js.UndefOr[js.Array[String]] = js.native
+      var `$inject`: js.UndefOr[js.Array[String]] = js.native
     }
   }
 }

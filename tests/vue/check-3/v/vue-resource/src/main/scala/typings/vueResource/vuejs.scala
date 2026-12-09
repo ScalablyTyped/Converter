@@ -539,45 +539,45 @@ object vuejs {
   trait Vue extends StObject {
     
     @JSName("$http")
-    def $http(options: HttpOptions): PromiseLike[HttpResponse]
+    def `$http`(options: HttpOptions): PromiseLike[HttpResponse]
     @JSName("$http")
-    var $http_Original: Call
+    var `$http_Original`: Call
     
     @JSName("$resource")
-    def $resource(url: String): ResourceMethods
+    def `$resource`(url: String): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: js.Object): ResourceMethods
+    def `$resource`(url: String, params: js.Object): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: js.Object, actions: Any): ResourceMethods
+    def `$resource`(url: String, params: js.Object, actions: Any): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: js.Object, actions: Any, options: HttpOptions): ResourceMethods
+    def `$resource`(url: String, params: js.Object, actions: Any, options: HttpOptions): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: js.Object, actions: Unit, options: HttpOptions): ResourceMethods
+    def `$resource`(url: String, params: js.Object, actions: Unit, options: HttpOptions): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: Unit, actions: Any): ResourceMethods
+    def `$resource`(url: String, params: Unit, actions: Any): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: Unit, actions: Any, options: HttpOptions): ResourceMethods
+    def `$resource`(url: String, params: Unit, actions: Any, options: HttpOptions): ResourceMethods
     @JSName("$resource")
-    def $resource(url: String, params: Unit, actions: Unit, options: HttpOptions): ResourceMethods
+    def `$resource`(url: String, params: Unit, actions: Unit, options: HttpOptions): ResourceMethods
     @JSName("$resource")
-    var $resource_Original: resource
+    var `$resource_Original`: resource
   }
   object Vue {
     
     inline def apply(
-      $http: Call,
-      $resource: (/* url */ String, /* params */ js.UndefOr[js.Object], /* actions */ js.UndefOr[Any], /* options */ js.UndefOr[HttpOptions]) => ResourceMethods
+      `$http`: Call,
+      `$resource`: (/* url */ String, /* params */ js.UndefOr[js.Object], /* actions */ js.UndefOr[Any], /* options */ js.UndefOr[HttpOptions]) => ResourceMethods
     ): Vue = {
-      val __obj = js.Dynamic.literal($http = $http.asInstanceOf[js.Any], $resource = js.Any.fromFunction4($resource))
+      val __obj = js.Dynamic.literal(`$http` = `$http`.asInstanceOf[js.Any], `$resource` = js.Any.fromFunction4(`$resource`))
       __obj.asInstanceOf[Vue]
     }
     
     @scala.inline
     implicit open class MutableBuilder[Self <: Vue] (val x: Self) extends AnyVal {
       
-      inline def set$http(value: Call): Self = StObject.set(x, "$http", value.asInstanceOf[js.Any])
+      inline def `set$http`(value: Call): Self = StObject.set(x, "$http", value.asInstanceOf[js.Any])
       
-      inline def set$resource(
+      inline def `set$resource`(
         value: (/* url */ String, /* params */ js.UndefOr[js.Object], /* actions */ js.UndefOr[Any], /* options */ js.UndefOr[HttpOptions]) => ResourceMethods
       ): Self = StObject.set(x, "$resource", js.Any.fromFunction4(value))
     }
