@@ -1,0 +1,5 @@
+> compile
+# The plugin installs the npm packages into `<crossTarget>/scalablytyped-npm`, where Node.js does not look.
+# Install the runtime package next to the build, so that `run` finds it with sbt 1.x and sbt 2.x.
+$ exec npm install --no-save --no-package-lock escape-html@1.0.3
+> run

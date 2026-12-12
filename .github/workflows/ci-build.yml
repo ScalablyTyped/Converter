@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: coursier/setup-action@v1
+      - uses: coursier/setup-action@v3.1.1
         with:
           apps: scalafmt
 
@@ -45,9 +45,9 @@ jobs:
 
       - uses: coursier/cache-action@v6.4
 
-      - uses: coursier/setup-action@v1
+      - uses: coursier/setup-action@v3.1.1
         with:
-          jvm: adoptium:1.21.0.1
+          jvm: temurin:21
           apps: sbt
 
       - name: Get tests folder sha
@@ -63,8 +63,8 @@ jobs:
       - name: Build and test
         run: |
           if [[ "${{ matrix.scala }}" == "3" ]]; then
-            # Scala 3 builds the sbt 2.x plugin
-            sbt "++3.9.0" test
+            # Scala 3 builds the sbt 2.x plugin. It must be the Scala version of sbt 2.x itself (see `scala3` in build.sbt).
+            sbt "++3.8.4" test
           else
             # Scala 2.12 builds the sbt 1.x plugin
             sbt "++2.12.20" test
@@ -73,6 +73,38 @@ jobs:
         env:
           CI: true
           CI_TEST_CACHE: ../test-cache
+
+  # A user project on Scala 3.9.0, with the sbt 1.x plugin (Scala 2.12) and the sbt 2.x plugin (Scala 3.8.4)
+  sbt-scripted-scala-3-9:
+    name: Scripted test for a Scala 3.9.0 project (sbt-converter on Scala ${{ matrix.scala }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        scala: [ "2.12.20", "3.8.4" ]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: coursier/cache-action@v6.4
+
+      - uses: coursier/setup-action@v3.1.1
+        with:
+          jvm: temurin:21
+          apps: sbt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run scripted test scala3/scala-3-9
+        run: >-
+          sbt "++${{ matrix.scala }}"
+          logging/publishLocal core/publishLocal phases/publishLocal ts/publishLocal scalajs/publishLocal
+          importer-portable/publishLocal
+          "sbt-converter/scripted scala3/scala-3-9"
 
 # commented out while I figure out how to speed it up or when to run it
 #  sbt-scripted-tests:
@@ -97,9 +129,9 @@ jobs:
 #          path: ~/.ivy2/local/org.scalablytyped
 #          key: scripted-v1-${{ steps.get-date.outputs.time }}
 #
-#      - uses: coursier/setup-action@v1
+#      - uses: coursier/setup-action@v3.1.1
 #        with:
-#          jvm: adoptium:1.21.0.1
+#          jvm: temurin:21
 #          apps: sbt
 #
 #      - name: Run scripted
