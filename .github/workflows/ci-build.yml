@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: coursier/setup-action@v1
+      - uses: coursier/setup-action@v3.1.1
         with:
           apps: scalafmt
 
@@ -45,9 +45,9 @@ jobs:
 
       - uses: coursier/cache-action@v6.4
 
-      - uses: coursier/setup-action@v1
+      - uses: coursier/setup-action@v3.1.1
         with:
-          jvm: adoptium:1.21.0.1
+          jvm: temurin:21
           apps: sbt
 
       - name: Get tests folder sha
@@ -63,8 +63,8 @@ jobs:
       - name: Build and test
         run: |
           if [[ "${{ matrix.scala }}" == "3" ]]; then
-            # Scala 3 builds the sbt 2.x plugin
-            sbt "++3.9.0" test
+            # Scala 3 builds the sbt 2.x plugin. It must be the Scala version of sbt 2.x itself (see `scala3` in build.sbt).
+            sbt "++3.8.4" test
           else
             # Scala 2.12 builds the sbt 1.x plugin
             sbt "++2.12.20" test
@@ -97,9 +97,9 @@ jobs:
 #          path: ~/.ivy2/local/org.scalablytyped
 #          key: scripted-v1-${{ steps.get-date.outputs.time }}
 #
-#      - uses: coursier/setup-action@v1
+#      - uses: coursier/setup-action@v3.1.1
 #        with:
-#          jvm: adoptium:1.21.0.1
+#          jvm: temurin:21
 #          apps: sbt
 #
 #      - name: Run scripted
